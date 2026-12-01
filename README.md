@@ -4,7 +4,7 @@ Développeur web freelance depuis 20 ans, fondateur de **Mascaret Web** (Bordeau
 J'enseigne aussi le développement en BTS SIO.
 
 ## Technos
-WordPress · PHP · JavaScript · HTML/CSS · Flutter
+WordPress · PHP · JavaScript · HTML/CSS
 
 ## Me trouver
 - Site : [mascaret-web.fr](https://mascaret-web.fr)
